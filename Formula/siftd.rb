@@ -3,8 +3,8 @@ class Siftd < Formula
 
   desc "Personal LLM usage analytics for CLI coding tools"
   homepage "https://github.com/kgruel/siftd"
-  url "https://files.pythonhosted.org/packages/2c/be/d71d029d3b862885315a1aaf8525effc58f87c9daad2a9437f61b5ced07a/siftd-0.14.0.tar.gz"
-  sha256 "3c5c69575db553be1ec3b6d2d550d636ecb262fd25658f916465727fcfeb87c5"
+  url "https://files.pythonhosted.org/packages/35/c5/308c0f9acc91355ee9d5643ea0ee8fc5221a6093ae83f3fa540e5f1e9545/siftd-0.15.1.tar.gz"
+  sha256 "973cb3a4bc0a9aca6d6cac4f749b72ba5dcfa3abe70da6f007ce2b4bb6be0b7a"
   license "MIT"
 
   depends_on "openssl@3"
